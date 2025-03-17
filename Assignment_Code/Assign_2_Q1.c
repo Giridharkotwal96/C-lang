@@ -5,10 +5,10 @@ void main()
 
 float l,m,n,o,p,avg ;
 
-printf("Enter 5 Numbers = \n");
-scanf("%f","%f","%f","%f","%f" ,&l,&m,&n,&o,&p);
+printf("\nEnter 5 Numbers = ");
+scanf("%f""%f""%f""%f""%f" ,&l,&m,&n,&o,&p);
 
 avg = (l+m+n+o+p)/5;
 
-printf("Avg of 5 No.s is = \n",avg);
+printf("Avg of 5 No.s is = %f\n",avg);
 }

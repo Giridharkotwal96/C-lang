@@ -6,61 +6,61 @@ void main()
 
 // Q1. WAP to display the max no. from the 3 no.s
 
-// int x,y,z ;
+int x,y,z ;
 
-// printf("Enter the number = ");
-// scanf("%d" "%d" "%d" , &x , &y , &z);
+printf("Enter the number = ");
+scanf("%d" "%d" "%d" , &x , &y , &z);
 
-// if(x>y && x>z)
-// {
+if(x>y && x>z)
+{
 
-// printf("The max number is x = %d\n",x);
+printf("The max number is x = %d\n",x);
 
 
-// }
-// else if(y>z)
-// {
+}
+else if(y>z)
+{
 
-// printf("The max number is y = %d\n",y);
+printf("The max number is y = %d\n",y);
 
-// }
-// else{
+}
+else{
 
-// printf("The max number is z = %d\n",z);
+printf("The max number is z = %d\n",z);
 
-// }
+}
 
 
 // Q2. WAP to find the smallest of two numbers using ternary operators also with conditional operators
 
-// int a , b ;
+int a , b ;
 
-// printf("Enter the two numbers = ");
-// scanf("%d" "%d", &a , &b);
+printf("Enter the two numbers = ");
+scanf("%d" "%d", &a , &b);
 
-// (a<b) ? printf("The smallest number is a = %d\n",a) : printf("The smallest number is b = %d\n",b);
+(a<b) ? printf("The smallest number is a = %d\n",a) : printf("The smallest number is b = %d\n",b);
 
-// if (a>b)
-// {
+if (a>b)
+{
 
-// printf("The smallest number is b = %d\n",b);
+printf("The smallest number is b = %d\n",b);
 
-// }
-// else
-// {
-//     printf("The smallest number is a = %d\n",a);
-// }
+}
+else
+{
+    printf("The smallest number is a = %d\n",a);
+}
 
 // Q3. WAP to ask temp in farhenheit and display it into celcius
 
-// float f , c  ;
+float f , c  ;
 
-// printf("Enter the temperature in farhenheit = ");
-// scanf("%f" , &f);
+printf("Enter the temperature in farhenheit = ");
+scanf("%f" , &f);
 
-// c = ( f - 32)* 5 / 9 ;
+c = ( f - 32)* 5 / 9 ;
 
-// printf("The temperature in celcius =%f\n" ,c);
+printf("The temperature in celcius =%f\n" ,c);
 
 // Q4. WAP to swap values of two variables with and without using third variable
 
